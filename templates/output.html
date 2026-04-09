@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medical Query Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="page-container">
+
+    <div class="card large-card">
+        <h1>Medical Query Analysis Result</h1>
+
+        <!-- TOP INFO BOXES -->
+        <div class="metrics-grid">
+
+            <!-- ✅ INPUT QUERY -->
+            <div class="metric-card">
+                <strong>Input Query:</strong><br>
+                {{ result.input_query }}
+            </div>
+
+            <div class="metric-card">
+                <strong>Selected Language:</strong><br>
+                {{ result.language }}
+            </div>
+
+            <div class="metric-card">
+                <strong>Matched Disease:</strong><br>
+                {{ result.matched_disease }}
+            </div>
+
+            <div class="metric-card">
+                <strong>Department:</strong><br>
+                {{ result.department }}
+            </div>
+
+            <div class="metric-card">
+                <strong>ICD Code:</strong><br>
+                {{ result.icd_code }}
+            </div>
+
+            <div class="metric-card">
+                <strong>SNOMED CT ID:</strong><br>
+                {{ result.snomed_id }}
+            </div>
+
+        </div>
+
+        <!-- ANSWER -->
+        <div class="section-box">
+            <h2>Generated Medical Answer</h2>
+            <p>{{ result.answer }}</p>
+        </div>
+
+        <!-- TREATMENTS -->
+        <div class="section-box">
+            <h2>Recommended Treatments</h2>
+            <ul>
+                {% for t in result.treatments %}
+                <li>{{ t }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <!-- RISK -->
+        <div class="section-box">
+            <h2>Risk Factors</h2>
+            <ul>
+                {% for r in result.risk_factors %}
+                <li>{{ r }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <!-- ENTITY -->
+        <div class="section-box">
+            <h2>Entity Linking</h2>
+            <p>{{ result.entity_linking }}</p>
+        </div>
+
+        <!-- REASONING -->
+        <div class="section-box">
+            <h2>Reasoning Path</h2>
+            <p>{{ result.reasoning_path }}</p>
+        </div>
+
+        <!-- METRICS -->
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <strong>Accuracy</strong><br>{{ result.accuracy }}
+            </div>
+
+            <div class="metric-card">
+                <strong>F1 Score</strong><br>{{ result.f1_score }}
+            </div>
+
+            <div class="metric-card">
+                <strong>NDCG</strong><br>{{ result.ndcg }}
+            </div>
+
+            <div class="metric-card">
+                <strong>Latency</strong><br>{{ result.latency }}
+            </div>
+        </div>
+
+        <br>
+
+        <a href="/input" class="main-btn secondary-btn">Analyze Another Query</a>
+
+    </div>
+
+</div>
+</body>
+</html>

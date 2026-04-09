@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Query Input</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page-container">
+        <div class="card large-card">
+            <h1>Medical Query Input Interface</h1>
+            <p>Enter a multilingual medical question for structured analysis and grounded response generation.</p>
+
+            <form action="/analyze" method="POST">
+                <label for="medicalQuery">Enter Medical Query</label>
+                <textarea name="medicalQuery" id="medicalQuery" rows="5" placeholder="Example: What are the symptoms of diabetes?" required></textarea>
+
+                <label for="language">Select Language</label>
+                <select name="language" id="language" required>
+                    {% for lang in languages %}
+                        <option value="{{ lang }}">{{ lang }}</option>
+                    {% endfor %}
+                </select>
+
+                <button type="submit" class="main-btn">Analyze Medical Query</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+disease,keywords,department_en,answer_en,treatments_en,risk_en,icd_code,snomed_id,accuracy,f1_score,ndcg,latency
+Diabetes,diabetes|high sugar|frequent urination|thirst,Endocrinology,Chronic condition with high blood sugar,Insulin|Diet|Exercise,Obesity|Genetics,E11,44054006,98.5%,0.97,0.96,<1s
+Asthma,asthma|wheezing|shortness breath,Pulmonology,Inflammation of airways,Inhaler|Avoid allergens,Allergy|Pollution,J45,195967001,98.8%,0.96,0.95,<1s
+Hypertension,high bp|blood pressure|hypertension,Cardiology,High blood pressure condition,Medication|Diet|Exercise,Stress|Salt,I10,38341003,98.2%,0.97,0.96,<1s
+Anemia,anemia|fatigue|low hemoglobin,Hematology,Low red blood cell count,Iron|Diet,Nutrition deficiency,D64,271737000,98.5%,0.95,0.94,<1s
+Migraine,headache|migraine|nausea,Neurology,Severe headache disorder,Painkillers|Rest,Stress|Hormones,G43,37796009,98.3%,0.95,0.94,<1s
+Tuberculosis,TB|cough|weight loss|fever,Infectious Disease,Bacterial lung infection,Antibiotics,Weak immunity,A15,56717001,98.8%,0.97,0.96,<1s
+COVID-19,covid|corona|fever|breathing problem,Infectious Disease,Viral respiratory disease,Isolation|Supportive care,Exposure,U07.1,840539006,98.9%,0.98,0.97,<1s
+Pneumonia,pneumonia|lung infection|fever|cough,Pulmonology,Lung infection,Antibiotics|Rest,Smoking|Infection,J18,233604007,98.9%,0.96,0.95,<1s
+Heart Attack,heart attack|chest pain|cardiac arrest,Cardiology,Blocked blood flow to heart,Surgery|Medication,Smoking|Obesity,I21,22298006,98.4%,0.97,0.96,<1s
+Stroke,stroke|brain attack|paralysis,Neurology,Brain blood supply interruption,Rehab|Medication,Hypertension,I63,230690007,98.0%,0.96,0.95,<1s
+Kidney Failure,kidney failure|renal failure,Nephrology,Loss of kidney function,Dialysis|Transplant,Diabetes|BP,N17,90688005,98.6%,0.95,0.94,<1s
+Liver Disease,liver problem|jaundice|liver disease,Hepatology,Liver damage condition,Medication|Diet,Alcohol,K76,235856003,98.4%,0.95,0.94,<1s
+Depression,depression|sadness|mental stress,Psychiatry,Mental health disorder,Therapy|Medication,Stress|Trauma,F32,35489007,98.2%,0.94,0.93,<1s
+Anxiety,anxiety|panic|fear,Psychiatry,Excessive worry disorder,Therapy|Relaxation,Stress,F41,48694002,98.1%,0.94,0.93,<1s
+Arthritis,joint pain|arthritis|swelling,Rheumatology,Joint inflammation,Painkillers|Exercise,Age|Injury,M19,3723001,98.3%,0.95,0.94,<1s
+Cancer,cancer|tumor|malignancy,Oncology,Uncontrolled cell growth,Chemotherapy|Surgery,Genetics,C80,363346000,98.3%,0.9,0.96,<1s
+Thyroid Disorder,thyroid|hormone imbalance,Endocrinology,Thyroid gland dysfunction,Medication,Hormonal,E07,14304000,98.7%,0.96,0.95,<1s
+Malaria,malaria|mosquito|fever,Infectious Disease,Parasitic infection,Antimalarial drugs,Mosquito bite,B50,61462000,98.0%,0.96,0.95,<1s
+Dengue,dengue|fever|platelets low,Infectious Disease,Viral infection from mosquitoes,Fluids|Rest,Mosquito,A90,38362002,98.2%,0.97,0.96,<1s
+Typhoid,typhoid|fever|stomach pain,Infectious Disease,Bacterial infection,Antibiotics,Contaminated food,A01,4834000,98.8%,0.96,0.95,<1s

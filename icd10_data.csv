@@ -1,0 +1,21 @@
+code,disease,description
+E11,Diabetes,Type 2 diabetes mellitus
+J45,Asthma,Chronic airway disease
+I10,Hypertension,High blood pressure
+D64,Anemia,Low hemoglobin
+G43,Migraine,Severe headache disorder
+A15,Tuberculosis,Bacterial lung infection
+U07.1,COVID-19,Coronavirus infection
+J18,Pneumonia,Lung infection
+I21,Heart Attack,Myocardial infarction
+I63,Stroke,Cerebral infarction
+N17,Kidney Failure,Acute kidney failure
+K76,Liver Disease,Liver disorders
+F32,Depression,Mental disorder
+F41,Anxiety,Anxiety disorder
+M19,Arthritis,Joint inflammation
+C80,Cancer,Malignant tumor
+E07,Thyroid Disorder,Endocrine disorder
+B50,Malaria,Parasitic infection
+A90,Dengue,Viral fever
+A01,Typhoid,Bacterial infection
